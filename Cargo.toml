@@ -1,0 +1,16 @@
+[package]
+name = "qwen_vl_test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+lexical-sort = "0.3"
+image = "0.25" # Used for basic validation/loading
+walkdir = "2"
